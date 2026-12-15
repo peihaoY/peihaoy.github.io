@@ -7,6 +7,30 @@
     <title>Peihao Yan</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css?v=20261215-2" />
+    <style>
+      #research {
+        padding: 22px 26px 26px;
+        background: #f0f5fa;
+        border-left: 4px solid var(--primary);
+      }
+      #research-title { font-size: 1.9rem; margin-bottom: 16px; }
+      .research-topics { color: #233f59; font-weight: 600; line-height: 1.5; gap: 14px 24px; }
+      @media (min-width: 841px) {
+        .research-topics { grid-template-columns: 43fr 57fr; }
+      }
+      #education-title { margin-bottom: 4px; font-size: 1.45rem; }
+      .education-list article { padding-inline: 0; }
+      .education-list article:first-child h3 { color: #263f58; font-size: 1.3rem; }
+      .education-list article:first-child p { color: var(--ink); }
+      .education-list article + article { padding-block: 10px; font-size: 1rem; gap: 6px 18px; }
+      .education-list article + article h3 { font: inherit; color: #394856; }
+      .education-list article + article span { color: var(--muted); font-weight: 400; font-size: .94rem; }
+      @media (max-width: 600px) {
+        #research { padding: 16px; }
+        #research-title { font-size: 1.6rem; }
+        .education-list article:first-child h3 { font-size: 1.15rem; }
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
