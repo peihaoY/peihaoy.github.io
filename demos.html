@@ -16,7 +16,6 @@
           <p class="nav-heading">Peihao Yan</p>
           <a href="index.html">Home</a>
           <a href="demos.html" aria-current="page">Project</a>
-          <a href="isac.html">ISAC</a>
           <a href="publications.html">Publications</a>
           <p class="nav-heading nav-group">External Links</p>
           <a href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
@@ -44,14 +43,25 @@
             <h2 id="sensing-title">Wireless Sensing and ISAC</h2>
             <div class="demo-grid demo-grid-single">
               <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/50m-azimuth-sensing-poster.jpg">
-                  <source src="assets/videos/50m-azimuth-sensing.mp4" type="video/mp4" />
+                <video controls muted playsinline preload="metadata" aria-label="Multiple Drones" poster="assets/images/three-drone-isac-poster.jpg">
+                  <source src="assets/videos/three-drone-isac.mp4" type="video/mp4" />
+                  Your browser does not support embedded video.
                 </video>
                 <div class="demo-card-content">
-                  <p class="demo-meta">5G ISAC · Range–Azimuth · Doppler</p>
-                  <h3>Tracking a Pedestrian with 5G Reflections</h3>
-                  <p>In this monostatic experiment, a 5G base station uses the same downlink signal to serve a phone and track a pedestrian. A receiver beside the transmitter measures echoes of the OFDM waveform. The range–azimuth map locates the pedestrian, while the Doppler map shows whether the person is moving toward or away from the station.</p>
-                  <p><a href="isac.html">View the latest drone field experiment →</a></p>
+                  <p class="demo-meta">5G ISAC · Outdoor Field Experiment</p>
+                  <h3>Sensing Multiple Drones with 5G Signals</h3>
+                  <p>How can a 5G base station distinguish several drones in flight? In this outdoor experiment, we use reflections of the same downlink waveform that carries user data to observe multiple drones at once.</p>
+                </div>
+              </article>
+              <article class="demo-card">
+                <video controls muted playsinline preload="metadata" aria-label="Single Drone" poster="assets/images/drone-isac-field-test-poster.jpg">
+                  <source src="assets/videos/drone-isac-field-test.mp4" type="video/mp4" />
+                  Your browser does not support embedded video.
+                </video>
+                <div class="demo-card-content">
+                  <p class="demo-meta">5G ISAC · Outdoor Field Experiment</p>
+                  <h3>Tracking a Single Drone in Real Time</h3>
+                  <p>As a drone flies through the test area, a receiver beside the 5G transmitter processes its echoes in real time. Range and azimuth indicate where the drone is, while the Doppler shift reveals its motion toward or away from the receiver.</p>
                 </div>
               </article>
 
