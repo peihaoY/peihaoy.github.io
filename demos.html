@@ -6,165 +6,116 @@
     <meta name="description" content="Research projects from Peihao Yan in wireless systems, 5G/6G, Open RAN, integrated sensing and communication, and anti-jamming communications." />
     <title>Research Projects | Peihao Yan</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=20261215-2" />
+    <link rel="stylesheet" href="academic.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
-    <div class="page-shell">
-      <aside class="sidebar">
-        <nav aria-label="Primary navigation">
-          <p class="nav-heading">Peihao Yan</p>
-          <a href="index.html">Home</a>
-          <a href="demos.html" aria-current="page">Research Projects</a>
-          <a href="publications.html">Publications</a>
-          <p class="nav-heading nav-group">External Links</p>
-          <a href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
-          <a href="https://github.com/peihaoY">GitHub</a>
-          <a href="mailto:phyan@msu.edu">Email</a>
-        </nav>
-      </aside>
-
-      <div class="content-column">
-        <header class="site-banner">
-          <div class="banner-copy">
-            <h1>Research Projects</h1>
-            <span>Wireless Networking · Sensing · Experimental Systems</span>
-          </div>
-          <div class="radio-pattern" aria-hidden="true"><span></span><span></span><span></span></div>
-        </header>
-
-        <main id="main" class="projects">
-          <section aria-labelledby="demo-library-title">
-            <h2 id="demo-library-title">Research Demonstrations</h2>
-            <p class="demo-intro">These experiments explore how 5G networks sense motion, serve mobile applications, and adapt to changing radio conditions. The digital twin studies pair field measurements from MSU’s private network with simulations of the same environment.</p>
-          </section>
-
-          <section id="sensing" aria-labelledby="sensing-title">
-            <h2 id="sensing-title">Wireless Sensing and ISAC</h2>
-            <div class="demo-grid demo-grid-single">
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" aria-label="Multiple Drones" poster="assets/images/three-drone-isac-poster.jpg">
-                  <source src="assets/videos/three-drone-isac.mp4" type="video/mp4" />
-                  Your browser does not support embedded video.
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">5G ISAC · Outdoor Field Experiment</p>
-                  <h3>Sensing Multiple Drones with 5G Signals</h3>
-                  <p>How can a 5G base station distinguish several drones in flight? In this outdoor experiment, we use reflections of the same downlink waveform that carries user data to observe multiple drones at once.</p>
-                </div>
-              </article>
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" aria-label="Single Drone" poster="assets/images/drone-isac-field-test-poster.jpg">
-                  <source src="assets/videos/drone-isac-field-test.mp4" type="video/mp4" />
-                  Your browser does not support embedded video.
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">5G ISAC · Outdoor Field Experiment</p>
-                  <h3>Tracking a Single Drone in Real Time</h3>
-                  <p>As a drone flies through the test area, a receiver beside the 5G transmitter processes its echoes in real time. Range and azimuth indicate where the drone is, while the Doppler shift reveals its motion toward or away from the receiver.</p>
-                </div>
-              </article>
-
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/four-port-csi-measurement-poster.jpg">
-                  <source src="assets/videos/four-port-csi-measurement.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">5G CSI · SRS · Four RX Ports</p>
-                  <h3>Measuring Uplink CSI as a Smartphone User Walks</h3>
-                  <p>What changes in the radio channel when a person starts walking? At MSU’s private 5G base station, we estimate channel state information (CSI) from the phone’s uplink sounding reference signals. Each column corresponds to one receive port. The top row shows magnitude across subcarriers, and the bottom row shows unwrapped phase.</p>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="digital-twin" aria-labelledby="digital-twin-title">
-            <h2 id="digital-twin-title">Digital Twin for 5G O-RAN</h2>
-            <div class="demo-grid demo-grid-single">
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/outdoor-csi-tracking-poster.jpg">
-                  <source src="assets/videos/outdoor-csi-tracking.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">Field Measurement · CSI · Mobility</p>
-                  <h3>Mapping Outdoor Channel Measurements to a Walking Route</h3>
-                  <p>To test how closely a digital twin reproduces a real channel, we recorded uplink CSI along an outdoor route. The replay aligns the user’s position and elevation with channel magnitude and unwrapped phase at four receive ports. This lets us compare measured and simulated channels at corresponding locations.</p>
-                </div>
-              </article>
-
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/aodt-cir-cfr-replay-poster.jpg">
-                  <source src="assets/videos/aodt-cir-cfr-replay.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">O-RAN Digital Twin · CIR/CFR · Replay</p>
-                  <h3>From Radio Paths to Subcarriers in a 5G Digital Twin</h3>
-                  <p>We use NVIDIA Aerial Omniverse Digital Twin (AODT) to replay a user’s route through a virtual campus. The channel impulse response (CIR) reveals the delay and strength of each simulated path. The channel frequency response (CFR) shows how those paths combine across 4,096 subcarriers. Together, the plots show how changes in the surrounding geometry affect signal strength at different frequencies.</p>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="oran-management" aria-labelledby="oran-management-title">
-            <h2 id="oran-management-title">5G O-RAN Resource Allocation and Mobility Management</h2>
-            <div class="demo-grid demo-grid-single">
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/vr-low-latency-tracking-poster.jpg">
-                  <source src="assets/videos/vr-low-latency-tracking.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">5G Edge AI · VR · Mobility</p>
-                  <h3>Offloading Person Detection from a VR Headset to a 5G Edge Server</h3>
-                  <p>A VR headset sends camera frames over 5G to an edge server, which detects people and returns their bounding boxes. The display pairs the wearer’s indoor route with the round-trip time for each frame. We use these measurements to evaluate mobility management for delay-sensitive inference.</p>
-                </div>
-              </article>
-
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/oran-drl-xapp-poster.jpg">
-                  <source src="assets/videos/oran-drl-xapp.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">O-RAN · DRL · Near-RT RIC</p>
-                  <h3>Adapting O-RAN Resource Slices with Deep Reinforcement Learning</h3>
-                  <p>A reinforcement learning xApp adjusts how radio resources are shared among slices as network conditions change. It runs on the near-real-time RAN Intelligent Controller and receives throughput, latency, and block error rate measurements from two distributed units over the E2 interface. The regret curve tracks how the policy performs relative to a reference over time.</p>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="systems" aria-labelledby="systems-title">
-            <h2 id="systems-title">Experimental Systems</h2>
-            <div class="demo-grid demo-grid-single">
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/wireless-network-platform-poster.jpg">
-                  <source src="assets/videos/wireless-network-platform.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">Private 5G · O-RAN · Testbed</p>
-                  <h3>Inside MSU’s Private 5G O-RAN Testbed</h3>
-                  <p>The floor plan shows where radio units serve smartphone users in MSU’s Engineering Building. The camera then shows the racks that house the baseband and edge computing systems. We use this testbed to evaluate how O-RAN control applications (xApps and rApps) affect service on commercial phones.</p>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="anti-jamming" aria-labelledby="anti-jamming-title">
-            <h2 id="anti-jamming-title">Anti-Jamming 5G mmWave Communications</h2>
-            <div class="demo-grid demo-grid-single">
-              <article class="demo-card">
-                <video controls muted playsinline preload="metadata" poster="assets/images/anti-jamming-mmwave-poster.jpg">
-                  <source src="assets/videos/anti-jamming-mmwave.mp4" type="video/mp4" />
-                </video>
-                <div class="demo-card-content">
-                  <p class="demo-meta">Anti-Jamming · 28 GHz · Beamforming</p>
-                  <h3>Recovering a Video Stream under Interference at 28 GHz</h3>
-                  <p>The receiver suppresses interference in two stages. Bayesian optimization steers the analog beam, and a modified minimum mean square error detector reduces residual interference in the digital signal. The GNU Radio display shows the received constellation alongside the video recovered over the 28 GHz link.</p>
-                </div>
-              </article>
-            </div>
-          </section>
-        </main>
+    <nav aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="demos.html" aria-current="page">Research Projects</a>
+      <a href="publications.html">Publications</a>
+      <a class="external" href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
+      <a href="https://github.com/peihaoY">GitHub</a>
+    </nav>
+    <main id="main" class="projects">
+      <h1>Research Projects</h1>
+      <div class="project-links">
+        <a href="#sensing">5G Sensing</a>
+        <a href="#digital-twin">Digital Twin</a>
+        <a href="#oran-management">O-RAN Management</a>
+        <a href="#systems">Testbed</a>
+        <a href="#anti-jamming">Anti-Jamming</a>
       </div>
-    </div>
+
+      <section id="sensing" aria-labelledby="sensing-title">
+        <h2 id="sensing-title">Wireless Sensing and ISAC</h2>
+        <div class="demo-grid demo-grid-single">
+          <article class="demo-card" id="multiple-drones">
+            <h3>Sensing Multiple Drones with 5G Signals</h3>
+            <p>How can a 5G base station distinguish several drones in flight? In this outdoor experiment, we use reflections of the same downlink waveform that carries user data to observe multiple drones at once.</p>
+            <video controls muted playsinline preload="metadata" aria-label="Multiple Drones" poster="assets/images/three-drone-isac-poster.jpg">
+              <source src="assets/videos/three-drone-isac.mp4" type="video/mp4" />
+              Your browser does not support embedded video.
+            </video>
+          </article>
+
+          <article class="demo-card">
+            <h3>Measuring Uplink CSI as a Smartphone User Walks</h3>
+            <p>What changes in the radio channel when a person starts walking? At MSU’s private 5G base station, we estimate channel state information (CSI) from the phone’s uplink sounding reference signals. Each column corresponds to one receive port. The top row shows magnitude across subcarriers, and the bottom row shows unwrapped phase.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/four-port-csi-measurement-poster.jpg">
+              <source src="assets/videos/four-port-csi-measurement.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
+      </section>
+
+      <section id="digital-twin" aria-labelledby="digital-twin-title">
+        <h2 id="digital-twin-title">Digital Twin for 5G O-RAN</h2>
+        <div class="demo-grid demo-grid-single">
+          <article class="demo-card">
+            <h3>Mapping Outdoor Channel Measurements to a Walking Route</h3>
+            <p>To test how closely a digital twin reproduces a real channel, we recorded uplink CSI along an outdoor route. The replay aligns the user’s position and elevation with channel magnitude and unwrapped phase at four receive ports. This lets us compare measured and simulated channels at corresponding locations.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/outdoor-csi-tracking-poster.jpg">
+              <source src="assets/videos/outdoor-csi-tracking.mp4" type="video/mp4" />
+            </video>
+          </article>
+
+          <article class="demo-card">
+            <h3>From Radio Paths to Subcarriers in a 5G Digital Twin</h3>
+            <p>We use NVIDIA Aerial Omniverse Digital Twin (AODT) to replay a user’s route through a virtual campus. The channel impulse response (CIR) reveals the delay and strength of each simulated path. The channel frequency response (CFR) shows how those paths combine across 4,096 subcarriers. Together, the plots show how changes in the surrounding geometry affect signal strength at different frequencies.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/aodt-cir-cfr-replay-poster.jpg">
+              <source src="assets/videos/aodt-cir-cfr-replay.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
+      </section>
+
+      <section id="oran-management" aria-labelledby="oran-management-title">
+        <h2 id="oran-management-title">5G O-RAN Resource Allocation and Mobility Management</h2>
+        <div class="demo-grid demo-grid-single">
+          <article class="demo-card">
+            <h3>Offloading Person Detection from a VR Headset to a 5G Edge Server</h3>
+            <p>A VR headset sends camera frames over 5G to an edge server, which detects people and returns their bounding boxes. The display pairs the wearer’s indoor route with the round-trip time for each frame. We use these measurements to evaluate mobility management for delay-sensitive inference.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/vr-low-latency-tracking-poster.jpg">
+              <source src="assets/videos/vr-low-latency-tracking.mp4" type="video/mp4" />
+            </video>
+          </article>
+
+          <article class="demo-card">
+            <h3>Adapting O-RAN Resource Slices with Deep Reinforcement Learning</h3>
+            <p>A reinforcement learning xApp adjusts how radio resources are shared among slices as network conditions change. It runs on the near-real-time RAN Intelligent Controller and receives throughput, latency, and block error rate measurements from two distributed units over the E2 interface. The regret curve tracks how the policy performs relative to a reference over time.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/oran-drl-xapp-poster.jpg">
+              <source src="assets/videos/oran-drl-xapp.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
+      </section>
+
+      <section id="systems" aria-labelledby="systems-title">
+        <h2 id="systems-title">Experimental Systems</h2>
+        <div class="demo-grid demo-grid-single">
+          <article class="demo-card">
+            <h3>Inside MSU’s Private 5G O-RAN Testbed</h3>
+            <p>The floor plan shows where radio units serve smartphone users in MSU’s Engineering Building. The camera then shows the racks that house the baseband and edge computing systems. We use this testbed to evaluate how O-RAN control applications (xApps and rApps) affect service on commercial phones.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/wireless-network-platform-poster.jpg">
+              <source src="assets/videos/wireless-network-platform.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
+      </section>
+
+      <section id="anti-jamming" aria-labelledby="anti-jamming-title">
+        <h2 id="anti-jamming-title">Anti-Jamming 5G mmWave Communications</h2>
+        <div class="demo-grid demo-grid-single">
+          <article class="demo-card">
+            <h3>Recovering a Video Stream under Interference at 28 GHz</h3>
+            <p>The receiver suppresses interference in two stages. Bayesian optimization steers the analog beam, and a modified minimum mean square error detector reduces residual interference in the digital signal. The GNU Radio display shows the received constellation alongside the video recovered over the 28 GHz link.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/anti-jamming-mmwave-poster.jpg">
+              <source src="assets/videos/anti-jamming-mmwave.mp4" type="video/mp4" />
+            </video>
+          </article>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
