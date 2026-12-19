@@ -6,127 +6,70 @@
     <meta name="description" content="Peihao Yan — Ph.D. candidate at Michigan State University researching spectrum efficiency, AI-driven optimization, 5G RAN, and integrated sensing and communication." />
     <title>Peihao Yan</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=20261215-2" />
-    <style>
-      #research {
-        padding: 22px 26px 26px;
-        background: #f0f5fa;
-        border-left: 4px solid var(--primary);
-      }
-      #research-title { font-size: 1.9rem; margin-bottom: 16px; }
-      .research-topics { color: #233f59; font-weight: 600; line-height: 1.5; gap: 14px 24px; }
-      @media (min-width: 841px) {
-        .research-topics { grid-template-columns: 43fr 57fr; }
-      }
-      #education-title { margin-bottom: 4px; font-size: 1.45rem; }
-      .education-list article { padding-inline: 0; }
-      .education-list article:first-child h3 { color: #263f58; font-size: 1.3rem; }
-      .education-list article:first-child p { color: var(--ink); }
-      .education-list article + article { padding-block: 10px; font-size: 1rem; gap: 6px 18px; }
-      .education-list article + article h3 { font: inherit; color: #394856; }
-      .education-list article + article span { color: var(--muted); font-weight: 400; font-size: .94rem; }
-      @media (max-width: 600px) {
-        #research { padding: 16px; }
-        #research-title { font-size: 1.6rem; }
-        .education-list article:first-child h3 { font-size: 1.15rem; }
-      }
-      #teaching-title, #review-title { margin-bottom: 14px; font-size: 1.45rem; }
-      .teaching-entry { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px; }
-      .teaching-entry h3 { margin: 0; color: #263f58; font-size: 1.125rem; }
-      .teaching-entry p { margin: 0; color: var(--muted); font-size: 1rem; }
-      .teaching-entry .term { color: var(--primary); font-weight: 600; }
-      .review-list { margin: 0; padding-left: 1.2em; font-size: 1rem; line-height: 1.55; }
-      .review-list li + li { margin-top: 5px; }
-      .review-list li::marker { color: var(--primary); }
-    </style>
+    <link rel="stylesheet" href="academic.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
-    <div class="page-shell">
-      <aside class="sidebar">
-        <nav aria-label="Primary navigation">
-          <p class="nav-heading">Peihao Yan</p>
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="demos.html">Research Projects</a>
-          <a href="publications.html">Publications</a>
-          <p class="nav-heading nav-group">External Links</p>
-          <a href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
-          <a href="https://github.com/peihaoY">GitHub</a>
-          <a href="mailto:phyan@msu.edu">Email</a>
-        </nav>
-      </aside>
+    <nav aria-label="Primary navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="demos.html">Research Projects</a>
+      <a href="publications.html">Publications</a>
+      <a class="external" href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
+      <a href="https://github.com/peihaoY">GitHub</a>
+    </nav>
+    <main id="main">
+      <header class="profile">
+        <img class="avatar" src="assets/images/peihao-yan-profile.jpg?v=20261030-2" alt="Portrait of Peihao Yan" width="400" height="400" />
+        <div class="identity">
+          <h1>Peihao Yan</h1>
+          <p class="affiliation">Ph.D. Candidate in Computer Science and Engineering<br>Michigan State University</p>
+          <a class="email" href="mailto:phyan@msu.edu">phyan@msu.edu</a>
+        </div>
+        <p class="bio">I study how AI can improve spectrum efficiency through resource allocation and scheduling in 5G Open RAN. My research also explores wireless network digital twins and integrated sensing and communication (ISAC). My advisor is <a href="https://inss.egr.msu.edu/team.html">Huacheng Zeng</a>.</p>
+      </header>
 
-      <div class="content-column">
-        <header class="site-banner">
-          <div class="banner-copy">
-            <h1>Peihao Yan</h1>
-            <span>Computer Science and Engineering · AI-Driven Wireless Networks, O-RAN, and ISAC</span>
-          </div>
-          <div class="radio-pattern" aria-hidden="true"><span></span><span></span><span></span></div>
-        </header>
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research Interests</h2>
+        <ul class="research-topics">
+          <li>AI for Open RAN</li>
+          <li>Radio Resource Management</li>
+          <li>Wireless Network Digital Twins</li>
+          <li>Integrated Sensing and Communication (ISAC)</li>
+        </ul>
+      </section>
 
-        <main id="main">
-          <section aria-labelledby="about-title">
-            <h2 id="about-title">About Me</h2>
-            <div class="intro-panel">
-              <img class="avatar" src="assets/images/peihao-yan-profile.jpg?v=20261030-2" alt="Portrait of Peihao Yan" width="400" height="400" />
-              <div>
-                <p>I am a Ph.D. candidate in Computer Science and Engineering at Michigan State University, advised by <a href="https://inss.egr.msu.edu/team.html">Huacheng Zeng</a>. My research focuses on resource allocation, spectrum efficiency, scheduling, AI-driven optimization, 5G open-radio access networks (O-RAN), and integrated sensing and communication (ISAC).</p>
-                <p class="quick-links">
-                  <a href="mailto:phyan@msu.edu">phyan@msu.edu</a>
-                  <a href="https://scholar.google.com/citations?hl=en&amp;user=ZL0hy0gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
-                  <a href="https://github.com/peihaoY">GitHub</a>
-                </p>
-              </div>
-            </div>
-          </section>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="education-list">
+          <article><div><h3>Ph.D. in Computer Science and Engineering</h3><p>Michigan State University</p></div><span>Aug 2023 – Present</span></article>
+          <article><div><h3>M.S. in Computer Science and Technology</h3><p>China University of Petroleum</p></div><span>Sep 2020 – Jun 2023</span></article>
+          <article><div><h3>B.S. in Communication Engineering</h3><p>China University of Petroleum</p></div><span>Sep 2016 – Jun 2020</span></article>
+        </div>
+      </section>
 
-          <section id="research" aria-labelledby="research-title">
-            <h2 id="research-title">Research Interests</h2>
-            <ul class="research-topics">
-              <li>AI for Open RAN</li>
-              <li>Radio Resource Management</li>
-              <li>Wireless Network Digital Twins</li>
-              <li>Integrated Sensing and Communication (ISAC)</li>
-            </ul>
-          </section>
+      <section id="teaching" aria-labelledby="teaching-title">
+        <h2 id="teaching-title">Teaching</h2>
+        <article class="teaching-entry">
+          <div><h3>CSE 422 – Computer Networks</h3>, Teaching Assistant, Michigan State University</div>
+          <p class="term"><time datetime="2024-01">Jan 2024</time> – <time datetime="2024-05">May 2024</time></p>
+        </article>
+      </section>
 
-          <section id="education" aria-labelledby="education-title">
-            <h2 id="education-title">Education</h2>
-            <div class="education-list">
-              <article><div><h3>Ph.D. in Computer Science and Engineering</h3><p>Michigan State University</p></div><span>Aug 2023 - Present</span></article>
-              <article><div><h3>M.S. in Computer Science and Technology</h3><p>China University of Petroleum</p></div><span>Sep 2020 - Jun 2023</span></article>
-              <article><div><h3>B.S. in Communication Engineering</h3><p>China University of Petroleum</p></div><span>Sep 2016 - Jun 2020</span></article>
-            </div>
-          </section>
-
-          <section id="teaching" aria-labelledby="teaching-title">
-            <h2 id="teaching-title">Teaching</h2>
-            <article class="teaching-entry">
-              <div>
-                <h3>CSE 422 – Computer Networks</h3>
-                <p>Teaching Assistant, Michigan State University</p>
-              </div>
-              <p class="term"><time datetime="2024-01">Jan 2024</time> – <time datetime="2024-05">May 2024</time></p>
-            </article>
-          </section>
-
-          <section id="review" aria-labelledby="review-title">
-            <h2 id="review-title">Journal Reviewer</h2>
-            <ul class="review-list">
-              <li>IEEE/ACM Transactions on Networking</li>
-              <li>IEEE Transactions on Information Forensics and Security</li>
-              <li>IEEE Journal on Selected Areas in Communications</li>
-              <li>IEEE Transactions on Communications</li>
-              <li>IEEE Transactions on Wireless Communications</li>
-              <li>IEEE Transactions on Machine Learning in Communications and Networking</li>
-              <li>IEEE Transactions on Network and Service Management</li>
-              <li>IEEE Open Journal of the Communications Society</li>
-              <li>IEEE Wireless Communications Letters</li>
-            </ul>
-          </section>
-        </main>
-      </div>
-    </div>
+      <section id="review" aria-labelledby="review-title">
+        <h2 id="review-title">Academic Service</h2>
+        <h3>Journal Reviewer</h3>
+        <ul class="review-list">
+          <li>IEEE/ACM Transactions on Networking</li>
+          <li>IEEE Transactions on Information Forensics and Security</li>
+          <li>IEEE Journal on Selected Areas in Communications</li>
+          <li>IEEE Transactions on Communications</li>
+          <li>IEEE Transactions on Wireless Communications</li>
+          <li>IEEE Transactions on Machine Learning in Communications and Networking</li>
+          <li>IEEE Transactions on Network and Service Management</li>
+          <li>IEEE Open Journal of the Communications Society</li>
+          <li>IEEE Wireless Communications Letters</li>
+        </ul>
+      </section>
+    </main>
   </body>
 </html>
