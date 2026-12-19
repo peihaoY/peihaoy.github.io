@@ -7,6 +7,23 @@
     <title>Peihao Yan</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="academic.css?v=20261219-3" />
+    <style>
+      .recent-research-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 18px; border-bottom: 1px solid var(--rule); padding-bottom: 9px; margin-bottom: 16px; }
+      .recent-research-heading h2 { border: 0; margin: 0; padding: 0; }
+      .recent-research-heading a, .recent-research-grid article > a { font-size: 16px; font-weight: 600; text-decoration: none; }
+      .recent-research-heading a:hover, .recent-research-grid article > a:hover { text-decoration: underline; }
+      .recent-research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+      .recent-research-grid article { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+      .recent-research-grid video { display: block; width: 100%; aspect-ratio: 2.1 / 1; object-fit: contain; background: #fff; margin-bottom: 13px; }
+      .recent-research-grid h3 { color: var(--navy); font-size: 19px; margin-bottom: 6px; }
+      .recent-research-grid p { color: var(--subtle); font-size: 17px; line-height: 1.55; margin-bottom: 10px; }
+      .recent-research-grid article > a { margin-top: auto; }
+      @media (max-width: 650px) {
+        .recent-research-grid { grid-template-columns: 1fr; gap: 26px; }
+        .recent-research-grid h3 { font-size: 18px; }
+        .recent-research-heading a, .recent-research-grid article > a { font-size: 15px; }
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -39,16 +56,28 @@
       </section>
 
       <section id="recent-research" aria-labelledby="recent-research-title">
-        <h2 id="recent-research-title">Recent Research</h2>
-        <article style="margin-bottom: 16px">
-          <h3><a href="demos.html#multiple-drones">Sensing Multiple Drones with 5G Signals</a></h3>
-          <p>Outdoor 5G sensing using downlink signal reflections to observe multiple drones in flight.</p>
-        </article>
-        <article style="margin-bottom: 16px">
-          <h3><a href="demos.html#digital-twin">Digital Twin for 5G O-RAN</a></h3>
-          <p>Measuring and optimizing the gap between real-world and simulated wireless channels.</p>
-        </article>
-        <p><a href="demos.html">All Research Projects →</a></p>
+        <div class="recent-research-heading">
+          <h2 id="recent-research-title">Recent Research</h2>
+          <a href="demos.html">All Research Projects →</a>
+        </div>
+        <div class="recent-research-grid">
+          <article>
+            <video controls muted playsinline preload="metadata" aria-label="Multiple drones sensing demonstration">
+              <source src="assets/videos/multidrone-web.mp4" type="video/mp4" />
+            </video>
+            <h3>Sensing Multiple Drones with 5G Signals</h3>
+            <p>Outdoor sensing with reflections from a commercial 5G downlink waveform.</p>
+            <a href="demos.html#multiple-drones">Explore project →</a>
+          </article>
+          <article>
+            <video controls muted playsinline preload="metadata" poster="assets/images/outdoor-csi-tracking-poster.jpg" aria-label="Digital twin outdoor channel measurement demonstration">
+              <source src="assets/videos/outdoor-csi-tracking.mp4" type="video/mp4" />
+            </video>
+            <h3>Digital Twin for 5G O-RAN</h3>
+            <p>Comparing measured and simulated channel responses along an outdoor route.</p>
+            <a href="demos.html#digital-twin">Explore project →</a>
+          </article>
+        </div>
       </section>
 
       <section id="education" aria-labelledby="education-title">
