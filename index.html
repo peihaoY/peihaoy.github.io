@@ -30,6 +30,14 @@
         #research-title { font-size: 1.6rem; }
         .education-list article:first-child h3 { font-size: 1.15rem; }
       }
+      #teaching-title, #review-title { margin-bottom: 14px; font-size: 1.45rem; }
+      .teaching-entry { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px; }
+      .teaching-entry h3 { margin: 0; color: #263f58; font-size: 1.125rem; }
+      .teaching-entry p { margin: 0; color: var(--muted); font-size: 1rem; }
+      .teaching-entry .term { color: var(--primary); font-weight: 600; }
+      .review-list { margin: 0; padding-left: 1.2em; font-size: 1rem; line-height: 1.55; }
+      .review-list li + li { margin-top: 5px; }
+      .review-list li::marker { color: var(--primary); }
     </style>
   </head>
   <body>
@@ -90,6 +98,32 @@
               <article><div><h3>M.S. in Computer Science and Technology</h3><p>China University of Petroleum</p></div><span>Sep 2020 - Jun 2023</span></article>
               <article><div><h3>B.S. in Communication Engineering</h3><p>China University of Petroleum</p></div><span>Sep 2016 - Jun 2020</span></article>
             </div>
+          </section>
+
+          <section id="teaching" aria-labelledby="teaching-title">
+            <h2 id="teaching-title">Teaching</h2>
+            <article class="teaching-entry">
+              <div>
+                <h3>CSE 422 – Computer Networks</h3>
+                <p>Teaching Assistant, Michigan State University</p>
+              </div>
+              <p class="term"><time datetime="2024-01">Jan 2024</time> – <time datetime="2024-05">May 2024</time></p>
+            </article>
+          </section>
+
+          <section id="review" aria-labelledby="review-title">
+            <h2 id="review-title">Journal Reviewer</h2>
+            <ul class="review-list">
+              <li>IEEE/ACM Transactions on Networking</li>
+              <li>IEEE Transactions on Information Forensics and Security</li>
+              <li>IEEE Journal on Selected Areas in Communications</li>
+              <li>IEEE Transactions on Communications</li>
+              <li>IEEE Transactions on Wireless Communications</li>
+              <li>IEEE Transactions on Machine Learning in Communications and Networking</li>
+              <li>IEEE Transactions on Network and Service Management</li>
+              <li>IEEE Open Journal of the Communications Society</li>
+              <li>IEEE Wireless Communications Letters</li>
+            </ul>
           </section>
         </main>
 
