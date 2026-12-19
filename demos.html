@@ -33,8 +33,8 @@
           <article class="demo-card" id="multiple-drones">
             <h3>Sensing Multiple Drones with 5G Signals</h3>
             <p>How can a 5G base station distinguish several drones in flight? In this outdoor experiment, we use reflections of the same downlink waveform that carries user data to observe multiple drones at once.</p>
-            <video controls muted playsinline preload="metadata" aria-label="Multiple Drones" poster="assets/images/three-drone-isac-poster.jpg">
-              <source src="assets/videos/three-drone-isac.mp4" type="video/mp4" />
+            <video controls muted playsinline preload="metadata" aria-label="Multiple Drones">
+              <source src="assets/videos/multidrone-web.mp4" type="video/mp4" />
               Your browser does not support embedded video.
             </video>
           </article>
@@ -73,49 +73,3 @@
       <section id="oran-management" aria-labelledby="oran-management-title">
         <h2 id="oran-management-title">5G O-RAN Resource Allocation and Mobility Management</h2>
         <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
-            <h3>Offloading Person Detection from a VR Headset to a 5G Edge Server</h3>
-            <p>A VR headset sends camera frames over 5G to an edge server, which detects people and returns their bounding boxes. The display pairs the wearer’s indoor route with the round-trip time for each frame. We use these measurements to evaluate mobility management for delay-sensitive inference.</p>
-            <video controls muted playsinline preload="metadata" poster="assets/images/vr-low-latency-tracking-poster.jpg">
-              <source src="assets/videos/vr-low-latency-tracking.mp4" type="video/mp4" />
-            </video>
-          </article>
-
-          <article class="demo-card">
-            <h3>Adapting O-RAN Resource Slices with Deep Reinforcement Learning</h3>
-            <p>A reinforcement learning xApp adjusts how radio resources are shared among slices as network conditions change. It runs on the near-real-time RAN Intelligent Controller and receives throughput, latency, and block error rate measurements from two distributed units over the E2 interface. The regret curve tracks how the policy performs relative to a reference over time.</p>
-            <video controls muted playsinline preload="metadata" poster="assets/images/oran-drl-xapp-poster.jpg">
-              <source src="assets/videos/oran-drl-xapp.mp4" type="video/mp4" />
-            </video>
-          </article>
-        </div>
-      </section>
-
-      <section id="systems" aria-labelledby="systems-title">
-        <h2 id="systems-title">Experimental Systems</h2>
-        <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
-            <h3>Inside MSU’s Private 5G O-RAN Testbed</h3>
-            <p>The floor plan shows where radio units serve smartphone users in MSU’s Engineering Building. The camera then shows the racks that house the baseband and edge computing systems. We use this testbed to evaluate how O-RAN control applications (xApps and rApps) affect service on commercial phones.</p>
-            <video controls muted playsinline preload="metadata" poster="assets/images/wireless-network-platform-poster.jpg">
-              <source src="assets/videos/wireless-network-platform.mp4" type="video/mp4" />
-            </video>
-          </article>
-        </div>
-      </section>
-
-      <section id="anti-jamming" aria-labelledby="anti-jamming-title">
-        <h2 id="anti-jamming-title">Anti-Jamming 5G mmWave Communications</h2>
-        <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
-            <h3>Recovering a Video Stream under Interference at 28 GHz</h3>
-            <p>The receiver suppresses interference in two stages. Bayesian optimization steers the analog beam, and a modified minimum mean square error detector reduces residual interference in the digital signal. The GNU Radio display shows the received constellation alongside the video recovered over the 28 GHz link.</p>
-            <video controls muted playsinline preload="metadata" poster="assets/images/anti-jamming-mmwave-poster.jpg">
-              <source src="assets/videos/anti-jamming-mmwave.mp4" type="video/mp4" />
-            </video>
-          </article>
-        </div>
-      </section>
-    </main>
-  </body>
-</html>
