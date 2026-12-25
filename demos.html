@@ -10,6 +10,12 @@
     <style>
       .demo-card p.project-paper { margin: 0.6rem 0 1rem; font-size: 0.95rem; line-height: 1.5; }
       .project-paper a { text-underline-offset: 0.15em; }
+      .projects .project-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem 1rem; }
+      .demo-card[id] { scroll-margin-top: 1rem; }
+      @media (max-width: 860px) {
+        .projects .project-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .projects .project-links a { white-space: normal; }
+      }
     </style>
   </head>
   <body>
@@ -25,11 +31,14 @@
     <main id="main" class="projects">
       <h1>Research Projects</h1>
       <div class="project-links">
-        <a href="#sensing">5G Sensing</a>
-        <a href="#digital-twin">Digital Twin</a>
-        <a href="#oran-management">O-RAN Management</a>
-        <a href="#systems">Testbed</a>
-        <a href="#anti-jamming">Anti-Jamming</a>
+        <a href="#multiple-drones">Drone Sensing</a>
+        <a href="#uplink-csi">Uplink CSI</a>
+        <a href="#outdoor-csi">Outdoor CSI Mapping</a>
+        <a href="#aodt">Digital Twin Replay</a>
+        <a href="#edge-ai">Edge AI Offloading</a>
+        <a href="#slicing">Resource Slicing</a>
+        <a href="#testbed">5G O-RAN Testbed</a>
+        <a href="#mmwave">mmWave Anti-Jamming</a>
       </div>
 
       <section id="sensing" aria-labelledby="sensing-title">
@@ -44,9 +53,13 @@
             </video>
           </article>
 
-          <article class="demo-card">
+          <article class="demo-card" id="uplink-csi">
             <h3>Measuring Uplink CSI as a Smartphone User Walks</h3>
             <p>What changes in the radio channel when a person starts walking? At MSU’s private 5G base station, we estimate channel state information (CSI) from the phone’s uplink sounding reference signals. Each column corresponds to one receive port. The top row shows magnitude across subcarriers, and the bottom row shows unwrapped phase.</p>
+            <p class="project-paper"><strong>Related paper</strong> · Under review<br />
+              Privacy Leakage in O-RAN: Remote CSI-based Respiration Eavesdropping using 5G Signal.<br />
+              R. Lin, G. Zhou, <strong>P. Yan</strong>, J. Lu, Q. Wang, and H. Zeng.
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/four-port-csi-measurement-poster.jpg">
               <source src="assets/videos/four-port-csi-measurement.mp4" type="video/mp4" />
             </video>
@@ -57,7 +70,7 @@
       <section id="digital-twin" aria-labelledby="digital-twin-title">
         <h2 id="digital-twin-title">Digital Twin for 5G O-RAN</h2>
         <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
+          <article class="demo-card" id="outdoor-csi">
             <h3>Mapping Outdoor Channel Measurements to a Walking Route</h3>
             <p>To test how closely a digital twin reproduces a real channel, we recorded uplink CSI along an outdoor route. The replay aligns the user’s position and elevation with channel magnitude and unwrapped phase at four receive ports. This lets us compare measured and simulated channels at corresponding locations.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
@@ -68,7 +81,7 @@
             </video>
           </article>
 
-          <article class="demo-card">
+          <article class="demo-card" id="aodt">
             <h3>From Radio Paths to Subcarriers in a 5G Digital Twin</h3>
             <p>We use NVIDIA Aerial Omniverse Digital Twin (AODT) to replay a user’s route through a virtual campus. The channel impulse response (CIR) reveals the delay and strength of each simulated path. The channel frequency response (CFR) shows how those paths combine across 4,096 subcarriers. Together, the plots show how changes in the surrounding geometry affect signal strength at different frequencies.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
@@ -84,7 +97,7 @@
       <section id="oran-management" aria-labelledby="oran-management-title">
         <h2 id="oran-management-title">5G O-RAN Resource Allocation and Mobility Management</h2>
         <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
+          <article class="demo-card" id="edge-ai">
             <h3>Offloading Person Detection from a VR Headset to a 5G Edge Server</h3>
             <p>A VR headset sends camera frames over 5G to an edge server, which detects people and returns their bounding boxes. The display pairs the wearer’s indoor route with the round-trip time for each frame. We use these measurements to evaluate mobility management for delay-sensitive inference.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
@@ -95,7 +108,7 @@
             </video>
           </article>
 
-          <article class="demo-card">
+          <article class="demo-card" id="slicing">
             <h3>Adapting O-RAN Resource Slices with Deep Reinforcement Learning</h3>
             <p>A reinforcement learning xApp adjusts how radio resources are shared among slices as network conditions change. It runs on the near-real-time RAN Intelligent Controller and receives throughput, latency, and block error rate measurements from two distributed units over the E2 interface. The regret curve tracks how the policy performs relative to a reference over time.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE/ACM ToN 2025<br />
@@ -111,7 +124,7 @@
       <section id="systems" aria-labelledby="systems-title">
         <h2 id="systems-title">Experimental Systems</h2>
         <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
+          <article class="demo-card" id="testbed">
             <h3>Inside MSU’s Private 5G O-RAN Testbed</h3>
             <p>The floor plan shows where radio units serve smartphone users in MSU’s Engineering Building. The camera then shows the racks that house the baseband and edge computing systems. We use this testbed to evaluate how O-RAN control applications (xApps and rApps) affect service on commercial phones.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE/ACM ToN 2025<br />
@@ -127,7 +140,7 @@
       <section id="anti-jamming" aria-labelledby="anti-jamming-title">
         <h2 id="anti-jamming-title">Anti-Jamming 5G mmWave Communications</h2>
         <div class="demo-grid demo-grid-single">
-          <article class="demo-card">
+          <article class="demo-card" id="mmwave">
             <h3>Recovering a Video Stream under Interference at 28 GHz</h3>
             <p>The receiver suppresses interference in two stages. Bayesian optimization steers the analog beam, and a modified minimum mean square error detector reduces residual interference in the digital signal. The GNU Radio display shows the received constellation alongside the video recovered over the 28 GHz link.</p>
             <p class="project-paper"><strong>Related paper</strong> · IEEE TMLCN 2025<br />
