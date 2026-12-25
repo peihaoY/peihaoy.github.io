@@ -16,6 +16,14 @@
         .projects .project-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .projects .project-links a { white-space: normal; }
       }
+      .projects .demo-card > p {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+      }
+      @media (min-width: 768px) {
+        .projects .demo-card > p:not(.project-paper) { text-align: justify; }
+      }
     </style>
   </head>
   <body>
