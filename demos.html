@@ -11,8 +11,22 @@
       .demo-card p.project-paper { margin: 0.6rem 0 1rem; font-size: 0.95rem; line-height: 1.5; }
       .project-paper a { text-underline-offset: 0.15em; }
       .projects .project-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem 1rem; }
+      .projects .project-links a {
+        color: #183956;
+        font-size: clamp(1rem, 1.65vw, 1.0625rem);
+        font-weight: 700;
+        line-height: 1.4;
+        padding: 0.5rem 0;
+        text-wrap: balance;
+      }
+      .projects .project-links a:hover,
+      .projects .project-links a:focus-visible {
+        color: #096896;
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
       .demo-card[id] { scroll-margin-top: 1rem; }
-      @media (max-width: 860px) {
+      @media (max-width: 960px) {
         .projects .project-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .projects .project-links a { white-space: normal; }
       }
@@ -39,13 +53,13 @@
     <main id="main" class="projects">
       <h1>Research Projects</h1>
       <div class="project-links">
-        <a href="#multiple-drones">Drone Sensing</a>
-        <a href="#uplink-csi">Uplink CSI</a>
-        <a href="#outdoor-csi">Outdoor CSI Mapping</a>
-        <a href="#aodt">Digital Twin Replay</a>
-        <a href="#edge-ai">Edge AI Offloading</a>
-        <a href="#slicing">Resource Slicing</a>
-        <a href="#testbed">5G O-RAN Testbed</a>
+        <a href="#multiple-drones">5G Drone Tracking</a>
+        <a href="#uplink-csi">Uplink CSI Measurement</a>
+        <a href="#outdoor-csi">Outdoor Channel Mapping</a>
+        <a href="#aodt">5G Digital Twin</a>
+        <a href="#edge-ai">Edge AI Offloading for VR</a>
+        <a href="#slicing">O-RAN Resource Slicing</a>
+        <a href="#testbed">MSU 5G O-RAN Testbed</a>
         <a href="#mmwave">mmWave Anti-Jamming</a>
       </div>
 
