@@ -7,6 +7,10 @@
     <title>Research Projects | Peihao Yan</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="academic.css?v=20261219-8" />
+    <style>
+      .demo-card p.project-paper { margin: 0.6rem 0 1rem; font-size: 0.95rem; line-height: 1.5; }
+      .project-paper a { text-underline-offset: 0.15em; }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -56,6 +60,9 @@
           <article class="demo-card">
             <h3>Mapping Outdoor Channel Measurements to a Walking Route</h3>
             <p>To test how closely a digital twin reproduces a real channel, we recorded uplink CSI along an outdoor route. The replay aligns the user’s position and elevation with channel magnitude and unwrapped phase at four receive ports. This lets us compare measured and simulated channels at corresponding locations.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
+              <a href="https://arxiv.org/pdf/2612.22701" target="_blank" rel="noopener noreferrer">Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/outdoor-csi-tracking-poster.jpg">
               <source src="assets/videos/outdoor-csi-tracking.mp4" type="video/mp4" />
             </video>
@@ -64,6 +71,9 @@
           <article class="demo-card">
             <h3>From Radio Paths to Subcarriers in a 5G Digital Twin</h3>
             <p>We use NVIDIA Aerial Omniverse Digital Twin (AODT) to replay a user’s route through a virtual campus. The channel impulse response (CIR) reveals the delay and strength of each simulated path. The channel frequency response (CFR) shows how those paths combine across 4,096 subcarriers. Together, the plots show how changes in the surrounding geometry affect signal strength at different frequencies.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
+              <a href="https://arxiv.org/pdf/2612.22701" target="_blank" rel="noopener noreferrer">Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/aodt-cir-cfr-replay-poster.jpg">
               <source src="assets/videos/aodt-cir-cfr-replay.mp4" type="video/mp4" />
             </video>
@@ -77,6 +87,9 @@
           <article class="demo-card">
             <h3>Offloading Person Detection from a VR Headset to a 5G Edge Server</h3>
             <p>A VR headset sends camera frames over 5G to an edge server, which detects people and returns their bounding boxes. The display pairs the wearer’s indoor route with the round-trip time for each frame. We use these measurements to evaluate mobility management for delay-sensitive inference.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
+              <a href="https://arxiv.org/pdf/2604.24501" target="_blank" rel="noopener noreferrer">Mobility Management for Delay-Critical Edge AI Offloading in 5G Open RAN [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/vr-low-latency-tracking-poster.jpg">
               <source src="assets/videos/vr-low-latency-tracking.mp4" type="video/mp4" />
             </video>
@@ -85,6 +98,9 @@
           <article class="demo-card">
             <h3>Adapting O-RAN Resource Slices with Deep Reinforcement Learning</h3>
             <p>A reinforcement learning xApp adjusts how radio resources are shared among slices as network conditions change. It runs on the near-real-time RAN Intelligent Controller and receives throughput, latency, and block error rate measurements from two distributed units over the E2 interface. The regret curve tracks how the policy performs relative to a reference over time.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE/ACM ToN 2025<br />
+              <a href="https://inss.egr.msu.edu/papers/Peihao25_xSlice_TNET.pdf" target="_blank" rel="noopener noreferrer">Near-Real-Time Resource Slicing for QoS Optimization in 5G O-RAN using Deep Reinforcement Learning [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/oran-drl-xapp-poster.jpg">
               <source src="assets/videos/oran-drl-xapp.mp4" type="video/mp4" />
             </video>
@@ -98,6 +114,9 @@
           <article class="demo-card">
             <h3>Inside MSU’s Private 5G O-RAN Testbed</h3>
             <p>The floor plan shows where radio units serve smartphone users in MSU’s Engineering Building. The camera then shows the racks that house the baseband and edge computing systems. We use this testbed to evaluate how O-RAN control applications (xApps and rApps) affect service on commercial phones.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE/ACM ToN 2025<br />
+              <a href="https://inss.egr.msu.edu/papers/Peihao25_xDiff_TNET.pdf" target="_blank" rel="noopener noreferrer">xDiff: Online Diffusion Model for Collaborative Inter-Cell Interference Management in 5G O-RAN [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/wireless-network-platform-poster.jpg">
               <source src="assets/videos/wireless-network-platform.mp4" type="video/mp4" />
             </video>
@@ -111,6 +130,9 @@
           <article class="demo-card">
             <h3>Recovering a Video Stream under Interference at 28 GHz</h3>
             <p>The receiver suppresses interference in two stages. Bayesian optimization steers the analog beam, and a modified minimum mean square error detector reduces residual interference in the digital signal. The GNU Radio display shows the received constellation alongside the video recovered over the 28 GHz link.</p>
+            <p class="project-paper"><strong>Related paper</strong> · IEEE TMLCN 2025<br />
+              <a href="https://inss.egr.msu.edu/papers/Peihao25_antijam_TMLCN.pdf" target="_blank" rel="noopener noreferrer">Anti-Jamming 5G Millimeter-Wave Communication via Joint Analog and Digital Beamforming: A Bayesian Optimization Approach [PDF]</a>
+            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/anti-jamming-mmwave-poster.jpg">
               <source src="assets/videos/anti-jamming-mmwave.mp4" type="video/mp4" />
             </video>
