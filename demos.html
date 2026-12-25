@@ -94,10 +94,6 @@
           <article class="demo-card" id="outdoor-csi">
             <h3>Mapping Outdoor Channel Measurements to a Walking Route</h3>
             <p>To evaluate our digital twin against a live 5G network, we measured uplink CSI as a smartphone user walked across the MSU campus. The replay pairs each measurement with the user’s location and elevation. We then replay the same route in simulation to compare measured and simulated channels at matching locations across all four receive ports.</p>
-            <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
-              <a href="https://arxiv.org/pdf/2612.22701" target="_blank" rel="noopener noreferrer">Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization [PDF]</a><br />
-              <strong>P. Yan</strong>, R. Lin, Q. Wang, and H. Zeng.
-            </p>
             <video controls muted playsinline preload="metadata" poster="assets/images/outdoor-csi-tracking-poster.jpg">
               <source src="assets/videos/outdoor-csi-tracking.mp4" type="video/mp4" />
             </video>
@@ -106,13 +102,13 @@
           <article class="demo-card" id="aodt">
             <h3>From Radio Paths to Subcarriers in a 5G Digital Twin</h3>
             <p>We coupled NVIDIA Aerial Omniverse Digital Twin (AODT) with a full 5G O-RAN stack to reproduce our campus network. The channel impulse response (CIR) shows the delay and strength of each path. The channel frequency response (CFR) shows how these paths combine across 4,096 subcarriers. Although the twin struggled to reproduce instantaneous channel measurements, the mean gap in per-user throughput was just 2.3% after calibration.</p>
+            <video controls muted playsinline preload="metadata" poster="assets/images/aodt-cir-cfr-replay-poster.jpg">
+              <source src="assets/videos/aodt-cir-cfr-replay.mp4" type="video/mp4" />
+            </video>
             <p class="project-paper"><strong>Related paper</strong> · IEEE INFOCOM 2027 (accepted)<br />
               <a href="https://arxiv.org/pdf/2612.22701" target="_blank" rel="noopener noreferrer">Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization [PDF]</a><br />
               <strong>P. Yan</strong>, R. Lin, Q. Wang, and H. Zeng.
             </p>
-            <video controls muted playsinline preload="metadata" poster="assets/images/aodt-cir-cfr-replay-poster.jpg">
-              <source src="assets/videos/aodt-cir-cfr-replay.mp4" type="video/mp4" />
-            </video>
           </article>
         </div>
       </section>
